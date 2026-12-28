@@ -1,0 +1,19 @@
+{
+  "schema": "iafh.update-control.v1",
+  "applicationId": "com.pocketforge.dailycostsandtasks",
+  "channel": "stable",
+  "versionCode": 1,
+  "keystore_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "control_mode": "OPTIONAL_UPDATE",
+  "control_revision": 1,
+  "last_good_revision": 0,
+  "apk_url": "https://releases.example.invalid/daily-costs-and-tasks-stable.apk",
+  "apk_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "apk_size_bytes": 1,
+  "apk_allowed_hosts": [
+    "releases.example.invalid"
+  ],
+  "release_notes": "UNSIGNED DRAFT ONLY — replace placeholder metadata before signing.",
+  "key_id": "owner-signing-key-not-configured",
+  "signature": ""
+}
