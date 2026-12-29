@@ -2,24 +2,13 @@
   "updatedAt": "2026-12-28T14:23:36.572806+00:00",
   "apps": [
     {
-      "appId": "com.pocketforge.dailycostsandtasks",
-      "appName": "Daily Costs And Tasks",
-      "slug": "daily-costs-and-tasks",
-      "versionCode": 1,
-      "versionName": "1.0.0",
-      "updateMode": "optional",
-      "apkUrl": "https://github.com/LAM211/my-apps-releases/releases/download/daily-costs-and-tasks-v1.0.0/daily-costs-and-tasks-v1.0.0.apk",
-      "releaseNotes": "Built automatically by PocketForge Central Hub v3.0",
-      "updatedAt": "2026-12-22T16:44:31.209121+00:00"
-    },
-    {
       "appId": "com.akariz.nihongo",
       "appName": "Akariz Nihongo",
       "slug": "AkarizNihongo",
       "versionCode": 2,
       "versionName": "1.0.2",
       "updateMode": "optional",
-      "apkUrl": "https://github.com/LAM211/my-apps-releases/releases/download/AkarizNihongo-v1.0.2/AkarizNihongo-v1.0.2.apk",
+      "apkUrl": "https://github.com/LAM211/my-apps-releases/releases/download/AkarizNihongo-v1.0.2/signed.apk",
       "releaseNotes": "Built automatically by PocketForge Central Hub.",
       "updatedAt": "2026-12-28T14:23:36.572806+00:00"
     }
