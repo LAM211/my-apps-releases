@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-28T14:23:36.572806+00:00",
+  "updatedAt": "2026-12-29T17:28:56.988500+00:00",
   "apps": [
     {
       "appId": "com.akariz.nihongo",
       "appName": "Akariz Nihongo",
       "slug": "AkarizNihongo",
-      "versionCode": 2,
-      "versionName": "1.0.2",
+      "versionCode": 3,
+      "versionName": "1.0.3",
       "updateMode": "optional",
-      "apkUrl": "https://github.com/LAM211/my-apps-releases/releases/download/AkarizNihongo-v1.0.2/signed.apk",
-      "releaseNotes": "Built automatically by PocketForge Central Hub.",
-      "updatedAt": "2026-12-28T14:23:36.572806+00:00"
+      "apkUrl": "https://github.com/LAM211/my-apps-releases/releases/download/AkarizNihongo-v1.0.3/AkarizNihongo-v1.0.3.apk",
+      "releaseNotes": "Fixed some errors",
+      "updatedAt": "2026-12-29T17:28:56.988500+00:00"
     }
   ]
 }
